@@ -59,6 +59,7 @@
         inputs.catppuccin.homeModules.catppuccin
         inputs.niri.homeModules.niri
         inputs.tuido.homeManagerModules.default
+        inputs.tas.homeManagerModules.default
       ];
       home-manager.users.pfingsbr = {...}: {
         imports = [homeFile];

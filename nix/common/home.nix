@@ -14,6 +14,7 @@
     ../../catpuccin/catppuccin.nix
     ../../hyprlock/hyprlock.nix
     ../../tuido/tuido.nix
+    ../../tas/tas.nix
   ];
 
   home = {

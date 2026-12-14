@@ -220,6 +220,7 @@
         "nixpkgs": "nixpkgs",
         "nur": "nur",
         "spicetify-nix": "spicetify-nix",
+        "tas": "tas",
         "tuido": "tuido"
       }
     },
@@ -271,6 +272,27 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "tas": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796342500,
+        "narHash": "sha256-gkIdmAbwijY9mvTAkzTAkLSDwReYUI54/opvH1LtFB0=",
+        "owner": "brysenPfingsten",
+        "repo": "tutor_appointment_filler",
+        "rev": "c0585848ff9fa0b0b134563f0eaa6fee95cf40b7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "brysenPfingsten",
+        "repo": "tutor_appointment_filler",
         "type": "github"
       }
     },
