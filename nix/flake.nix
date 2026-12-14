@@ -27,6 +27,13 @@
       url = "path:/home/pfingsbr/Projects/tuido";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    codex-cli-nix = {
+      url = "github:sadjow/codex-cli-nix";
+    };
+    tas = {
+      url = "github:brysenPfingsten/tutor_appointment_filler";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs @ {

@@ -1,4 +1,8 @@
-{pkgs, ...}: let
+{
+  pkgs,
+  inputs,
+  ...
+}: let
   resyntax-bin = pkgs.writeShellScriptBin "resyntax" ''
     exec ${pkgs.racket}/bin/racket -l- resyntax/cli.rkt "$@"
   '';
@@ -53,10 +57,10 @@ in {
     # Lean
     lean4
     # Rocq
-    rocqPackages.coq
-    rocqPackages.coq-lsp
-    rocqPackages.stdpp
-    rocqPackages.stdlib
+    rocqPackages_9_1.coq
+    rocqPackages_9_1.coq-lsp
+    rocqPackages_9_1.stdpp
+    rocqPackages_9_1.stdlib
     # Haskell
     ghc
     cabal-install
@@ -79,7 +83,7 @@ in {
     lazydocker
     docker
     docker-compose
-    codex
+    inputs.codex-cli-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
     claude-code
   ];
 
